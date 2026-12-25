@@ -1,0 +1,63 @@
+arabidopsis	built 2026-12-21
+arabidopsis	org.At.tair.db 3.22.0
+arabidopsis	STRING 12.5
+arabidopsis	GO_BP terms 5443
+arabidopsis	GO_CC terms 953
+arabidopsis	GO_MF terms 3030
+arabidopsis	KEGG terms 163
+fly	built 2026-12-21
+fly	org.Dm.eg.db 3.22.0
+fly	STRING 12.5
+fly	GO_BP terms 7258
+fly	GO_CC terms 1299
+fly	GO_MF terms 3234
+fly	KEGG terms 162
+fly	Reactome terms 1599
+human	built 2026-12-09
+human	org.Hs.eg.db 3.22.0
+human	STRING 12.5
+human	GO_BP terms 15046
+human	GO_CC terms 2009
+human	GO_MF terms 5076
+human	KEGG terms 373
+human	Reactome terms 2863
+mouse	built 2026-12-09
+mouse	org.Mm.eg.db 3.22.0
+mouse	STRING 12.5
+mouse	GO_BP terms 15169
+mouse	GO_CC terms 2004
+mouse	GO_MF terms 5110
+mouse	KEGG terms 369
+mouse	Reactome terms 1842
+rat	built 2026-12-21
+rat	org.Rn.eg.db 3.22.0
+rat	STRING 12.5
+rat	GO_BP terms 15100
+rat	GO_CC terms 1984
+rat	GO_MF terms 5014
+rat	KEGG terms 369
+rat	Reactome terms 1829
+worm	built 2026-12-21
+worm	org.Ce.eg.db 3.22.0
+worm	STRING 12.5
+worm	GO_BP terms 5717
+worm	GO_CC terms 1150
+worm	GO_MF terms 2713
+worm	KEGG terms 154
+worm	Reactome terms 1416
+yeast	built 2026-12-21
+yeast	org.Sc.sgd.db 3.22.0
+yeast	STRING 12.5
+yeast	GO_BP terms 4590
+yeast	GO_CC terms 974
+yeast	GO_MF terms 2597
+yeast	KEGG terms 143
+yeast	Reactome terms 856
+zebrafish	built 2026-12-21
+zebrafish	org.Dr.eg.db 3.22.0
+zebrafish	STRING 12.5
+zebrafish	GO_BP terms 9168
+zebrafish	GO_CC terms 1370
+zebrafish	GO_MF terms 3735
+zebrafish	KEGG terms 197
+zebrafish	Reactome terms 1700

@@ -1,0 +1,28 @@
+name: twin
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas>=2,<3
+  - r-base=4.5
+  - r-data.table
+  - r-matrix
+  - r-matrixstats
+  - r-statmod
+  - r-ggplot2
+  - r-gtable
+  - r-pheatmap
+  - r-igraph>=2.1
+  - r-survival
+  - bioconductor-deseq2
+  - bioconductor-edger
+  - bioconductor-limma
+  - bioconductor-fgsea
+  - bioconductor-gsva>=2
+  - bioconductor-biocparallel
+  - bioconductor-annotationdbi
+  - bioconductor-go.db
+  - r-biocmanager

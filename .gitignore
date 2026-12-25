@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+.env
+.venv/
+db/
+ref/
+raw/
+results/
+runs/
+*.log
+*.rds
+*.gtf*
+*.zip
