@@ -1,0 +1,94 @@
+TWIN Noncommercial Academic Research License
+Version 1.0
+
+Copyright (c) 2026 Jinan University (暨南大学)
+
+1. Scope
+
+Jinan University owns the copyright in the TWIN software. This license
+covers the TWIN source code and accompanying documentation provided by
+Jinan University at https://github.com/zhenz8381-web/TWIN (the Software).
+Section 4 separately grants permission to practice the identified
+patented method for noncommercial academic research.
+
+2. Permitted use
+
+Jinan University grants you a nonexclusive, royalty-free license to
+download, copy, install, run and modify the Software solely for
+noncommercial academic research. This includes reproducing published
+results and adapting the Software for additional species using your own
+annotations and reference databases.
+
+You may share copies and modifications within your research team for
+the same purpose, provided each recipient receives this license and
+complies with its terms. Retain all copyright and attribution notices,
+include this license with each copy and clearly identify your changes.
+
+You may publish and share your research findings, figures and analysis
+results. This license gives Jinan University no ownership interest
+in your data or findings. When publishing work that uses TWIN, please
+cite the relevant publication, if available, and identify the repository
+and software version or commit used.
+
+3. Restrictions
+
+Commercial use of the Software or the patented method requires prior
+written permission from Jinan University. This includes incorporating
+the Software into a commercial product, offering paid analysis services
+or performing contract research for a company's commercial benefit.
+These restrictions apply to the original Software and modified versions.
+
+This license does not permit sublicensing, public redistribution of the
+Software or operating a public service based on it without separate
+written permission. Nothing in this license limits rights independently
+granted under GitHub's Terms of Service or applicable law.
+
+4. Noncommercial academic research patent license
+
+TWIN implements the Search for Minimum Range (SMR) algorithm. The
+following Chinese invention patent relates to the determination of
+reference intervals from gene expression data.
+
+Title as granted:
+基于转录组测序基因表达量数据制定生物标志物参考区间的方法
+English translation:
+Method for establishing biomarker reference intervals based on
+gene expression data from transcriptome sequencing
+Patentee at grant: Jinan University (暨南大学)
+Patent number: ZL 2024 1 1474842.0
+Grant publication number: CN 119479805 B
+Grant publication date: 17 October 2025
+
+Jinan University grants researchers and research teams a nonexclusive,
+royalty-free license under the Chinese patent identified above to
+practice the patented method solely for noncommercial academic research.
+This permission extends to researchers outside Jinan University. No
+separate permission from Jinan University is required for uses covered
+by this grant.
+
+This grant applies only where and while the identified patent is in
+force. It does not authorize commercial use or sublicensing and does
+not cover other patents. Nothing in this license limits exceptions or
+exemptions available under applicable law.
+
+5. Third-party materials
+
+Third-party software, annotations, databases and datasets are subject
+to their own terms. This license does not grant rights to those materials.
+
+6. Research use and disclaimer
+
+The Software is intended for research only. It is not intended for
+clinical diagnosis or treatment decisions. To the extent permitted by
+applicable law, the Software is provided "as is", without warranties of
+any kind, including accuracy, fitness for a particular purpose or
+noninfringement. To the same extent, Jinan University and the contributors
+are not liable for losses or damages arising from use of the Software.
+
+7. Other permissions
+
+For commercial licensing, patent inquiries or other permissions, contact
+the TWIN team through the Contact page at
+https://bioinformaticsscience.cn/twin/contact.html.
+Only the relevant rights holders or their authorized representatives
+may grant such permissions. All rights not expressly granted are reserved.
